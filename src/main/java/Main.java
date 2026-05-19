@@ -1,11 +1,31 @@
+import  java.util.Scanner;
+
 public class Main {
 
     public static void main (String[] args) {
-        //order of operator [Parentheses-Exposant-M-D-A-S]
+        //shopping cart program
 
-        double result = 3+4*(7-5)/2;
+        Scanner scanner = new Scanner(System.in);
 
-        System.out.println(result);
+        String item;
+        double price;
+        int quantity;
+        char currency = '$' ;
+        double total;
+
+        System.out.print("What item would you like to buy?: ");
+        item = scanner.nextLine();
+
+        System.out.print("What is the price for each?: ");
+        price = scanner.nextDouble();
+
+        System.out.print("How many would you like?: ");
+        quantity = scanner.nextInt();
+
+        total = price * quantity;
+        System.out.println("You have bought " + quantity + " " + item + "/s ");
+        System.out.println("Your tootal is " +currency+ total);
+        scanner.close();
     }
 
 }
