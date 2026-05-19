@@ -7,24 +7,30 @@ import java.util.Scanner;
     scanner.nextLine
     between the user input
 */
+
+// without the local import the double input doesnt red . instead it red ,
+
 public class Main {
 
     public static void main (String[] args) {
 
+        //calculate area of a rectangle
+
+        double width = 0;
+        double height = 0;
+        double area = 0;
+
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Enter your name: ");
-        // .next dont read space
-        String name = scanner.nextLine();
+        System.out.print("Enter the width: ");
+        width = scanner.nextDouble();
 
-        System.out.print("Enter your age: ");
-        // for double nextDouble
-        int age = scanner.nextInt();
+        System.out.print("Enter the height: ");
+        height = scanner.nextDouble();
 
-        System.out.println("Hello, " + name);
-        System.out.println("Your are " + age + " years old.");
+        area = width * height;
+        System.out.println("The area is: " + area +" cm²");
 
-        //always close the scanner
         scanner.close();
     }
 
