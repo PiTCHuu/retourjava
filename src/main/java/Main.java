@@ -1,21 +1,31 @@
+import java.util.Scanner;
+
+//scanner is for user input
+
+/*  if you encounter a probleme with the input
+    just put
+    scanner.nextLine
+    between the user input
+*/
 public class Main {
 
     public static void main (String[] args) {
 
-        // pour les a la ligne println == print ("\n")
-        /*
-            m
-            i
-            d
-        */
-        // in java, it's cammel case
+        Scanner scanner = new Scanner(System.in);
 
-        boolean isMarried = false;
+        System.out.print("Enter your name: ");
+        // .next dont read space
+        String name = scanner.nextLine();
 
-        String name = "Navalona";
-        String food = "pizza";
+        System.out.print("Enter your age: ");
+        // for double nextDouble
+        int age = scanner.nextInt();
 
-        System.out.println("Her name is " + name + " ,she really likes " + food);
+        System.out.println("Hello, " + name);
+        System.out.println("Your are " + age + " years old.");
+
+        //always close the scanner
+        scanner.close();
     }
 
 }
