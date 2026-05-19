@@ -8,22 +8,14 @@ public class Main {
             i
             d
         */
-
-        System.out.print("Mamiharivony Navalona \n");
-        System.out.print("Mafinaritra izy");
-
-
-        // in java it's cammel case
+        // in java, it's cammel case
 
         boolean isMarried = false;
 
-        System.out.println("Married? " + isMarried);
+        String name = "Navalona";
+        String food = "pizza";
 
-        if (isMarried) {
-            System.out.print("You are not married\n");
-        }else  {
-            System.out.print("You are married\n");
-        }
+        System.out.println("Her name is " + name + " ,she really likes " + food);
     }
 
 }
