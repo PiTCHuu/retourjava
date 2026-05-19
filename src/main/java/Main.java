@@ -1,20 +1,14 @@
 public class Main {
 
     public static void main (String[] args) {
-        //arithmetic operator
+        //augmented assignment operator
 
         int x = 10;
         int y = 3;
-        int z;
 
-        z = x + y;
-        z = x - y;
-        z = x * y;
-        z = x / y;
-        z = x % y;
+        x += y; // same as x = x + y
 
-        System.out.println(z);
-
+        System.out.println(x);
     }
 
 }
