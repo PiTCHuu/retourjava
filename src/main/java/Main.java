@@ -1,18 +1,11 @@
 public class Main {
 
     public static void main (String[] args) {
-        //increment and decrement operator
+        //order of operator [Parentheses-Exposant-M-D-A-S]
 
-        int x = 1;
+        double result = 3+4*(7-5)/2;
 
-
-        x++;
-        x++;
-        x++;
-        x--;
-
-
-        System.out.println(x);
+        System.out.println(result);
     }
 
 }
